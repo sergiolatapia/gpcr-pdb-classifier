@@ -1,4 +1,4 @@
-# gpcr_pdb_annotator
+# gpcr_pdb_classifier
 
 Given a GPCR structure from the PDB, report:
 
